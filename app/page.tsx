@@ -1,0 +1,28 @@
+import Nav from "@/components/Nav";
+import Motion from "@/components/Motion";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
+import { About, Field, Hero, Marquee, Preloader, Process, Products, Reach, Safety, Sectors } from "@/components/Sections";
+
+export default function Home() {
+  return (
+    <>
+      <Preloader />
+      <Motion />
+      <Nav />
+      <main>
+        <Hero />
+        <Marquee />
+        <About />
+        <Products />
+        <Reach />
+        <Field />
+        <Sectors />
+        <Process />
+        <Safety />
+        <Contact />
+      </main>
+      <Footer />
+    </>
+  );
+}
