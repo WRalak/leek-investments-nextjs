@@ -5,6 +5,8 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 
+const NOZZLE = '<path d="M35 30c5 6 8 13 8 24" fill="none" stroke="#061a1f" stroke-width="7" stroke-linecap="round"/><path d="M35 30c5 6 8 13 8 24" fill="none" stroke="#3b4c50" stroke-width="4.4" stroke-linecap="round"/><path d="M3 3 15 13" stroke="#061a1f" stroke-width="5.4" stroke-linecap="round"/><path d="M3 3 15 13" stroke="#d6dcda" stroke-width="3" stroke-linecap="round"/><path class="nb" d="M12.5 9.5 21 4.5l10.5 2.5 8 9.5-4.5 5.5-9.5-3-6.5 3.5z" fill="#ff5a1f" stroke="#061a1f" stroke-width="1.6" stroke-linejoin="round"/><path d="M27.5 15.5 37 30l-5 3.2-9-13.5z" fill="#1b2a2e" stroke="#061a1f" stroke-width="1.4" stroke-linejoin="round"/><path d="M21 18.5c1.6 4.6 4.6 8 8.8 9.6" fill="none" stroke="#061a1f" stroke-width="1.8" stroke-linecap="round"/><path d="M23 7.5l8 2" stroke="#ffb38a" stroke-width="1.6" stroke-linecap="round"/>';
+
 const $ = <T extends Element = HTMLElement>(s: string) => document.querySelector<T>(s);
 const $$ = <T extends Element = HTMLElement>(s: string) => [...document.querySelectorAll<T>(s)];
 
@@ -35,7 +37,30 @@ export default function Motion() {
         const t = (e.target as HTMLElement).closest<HTMLElement>("[data-c]");
         ring.classList.toggle("on", !!t);
         if (t) rl.textContent = t.dataset.c ?? "";
+        const el = e.target as HTMLElement;
+        cur.classList.toggle("on", !!t);
+        cur.classList.toggle("hot", !!el.closest("a,button,[data-c],select,.tk,.th,.svc li"));
+        cur.classList.toggle("txt", !!el.closest("input,textarea"));
       }) as EventListener);
+      on(window, "pointerdown", ((e: PointerEvent) => {
+        if (e.pointerType !== "mouse") return;
+        cur.classList.add("down");
+        if (still) return;
+        for (let i = 0; i < 6; i++) {
+          const d = document.createElement("i");
+          d.className = "spl";
+          document.body.appendChild(d);
+          const a = Math.PI * (1.1 + i * 0.16), v = 26 + Math.random() * 22;
+          d.animate(
+            [
+              { transform: `translate(${e.clientX}px,${e.clientY}px) scale(1)`, opacity: 1 },
+              { transform: `translate(${e.clientX + Math.cos(a) * v}px,${e.clientY + Math.sin(a) * v * 0.2 + v * 0.9}px) scale(.3)`, opacity: 0 },
+            ],
+            { duration: 600 + Math.random() * 200, easing: "cubic-bezier(.2,.8,.4,1)" },
+          ).onfinish = () => d.remove();
+        }
+      }) as EventListener);
+      on(window, "pointerup", () => cur.classList.remove("down"));
     }
     const cursorTick = () => {
       if (!fine || !ring) return;
@@ -273,7 +298,11 @@ export default function Motion() {
 
   return (
     <>
-      <div id="cur" />
+      <div id="cur">
+        <svg viewBox="0 0 48 56" aria-hidden="true" dangerouslySetInnerHTML={{ __html: NOZZLE }} />
+        <i className="dp" />
+        <i className="dp" />
+      </div>
       <div id="ring">
         <span id="rl">View</span>
       </div>
