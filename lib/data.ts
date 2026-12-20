@@ -42,7 +42,7 @@ export const strip1: [string, string, boolean?][] = [
   ["deck", "Pipelines on the deck of a tanker ship", true],
   ["harbour", "A busy harbour with ships and barges"],
   ["placards", "Hazard placards on a fuel tanker", true],
-  ["diesel", "A tanker truck on the road"],
+  ["night-tanker", "A fuel tanker parked at a service station at night"],
 ];
 export const strip2: [string, string, boolean?][] = [
   ["bunker", "A tanker vessel at sea, seen from above"],
@@ -76,7 +76,7 @@ export const MOMBASA = project(-4.04, 39.67);
 
 export const services: { t: string; d: string; inc: string[]; img: string }[] = [
   { t: "Bulk wholesale supply", d: "Diesel, petrol, kerosene and lubricants in bulk for resellers, distributors and large users.", inc: ["Volume pricing", "Drum, tank or truckload", "Regular or one-off orders"], img: "tanks-sea" },
-  { t: "Delivery & logistics", d: "Tanker delivery to your depot, station or site — scheduled around your operation.", inc: ["Placarded tankers", "Scheduled drops", "Collection from depot"], img: "diesel" },
+  { t: "Delivery & logistics", d: "Tanker delivery to your depot, station or site — scheduled around your operation.", inc: ["Placarded tankers", "Scheduled drops", "Collection from depot"], img: "night-tanker" },
   { t: "Marine bunkering", d: "Marine fuel supplied to vessels calling at the port of Mombasa — at berth or at anchorage.", inc: ["Marine gas oil (MGO)", "At berth or anchorage", "Scheduled around port calls"], img: "bunker" },
   { t: "Export supply", d: "Supply for regional and international buyers, arranged end to end on international terms.", inc: ["FOB, CIF or DAP", "Export documentation support", "USD invoicing"], img: "harbour" },
   { t: "Contract & fleet supply", d: "Standing supply agreements that keep fleets and businesses fuelled without re-ordering every time.", inc: ["Agreed volumes & schedules", "Monthly statements", "Dedicated account contact"], img: "trailer" },
