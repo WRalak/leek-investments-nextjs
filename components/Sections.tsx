@@ -391,7 +391,7 @@ export function Safety() {
             Petroleum is hazardous to store and move. Safe handling at every stage protects our people, our customers, the public and the environment.
           </p>
           <div className="ph-img rv">
-            <img src={img("placards")} alt="Hazard placards and warning panels on the back of a fuel tanker" loading="lazy" />
+            <img src={img("worker")} alt="A worker in a hard hat, safety glasses, gloves and high-visibility vest" loading="lazy" />
           </div>
         </div>
         <div>

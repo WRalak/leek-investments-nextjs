@@ -26,7 +26,7 @@ export const sectors: Sector[] = [
   { t: "Construction & mining", d: "Fuel and lubricants for plant, machinery and site generators.", bg: "#072a31", fg: "#efe6d6", img: "construction", alt: "An orange excavator working on a construction site" },
   { t: "Agriculture", d: "Keeping tractors, pumps and irrigation running through every season.", bg: "#2f6b1f", fg: "#f0f7e6", img: "farm", alt: "A farmer ploughing a field with a blue tractor" },
   { t: "Industry & power", d: "Supply for factories, boilers and standby power.", bg: "#efe6d6", fg: "#061a1f", img: "tanks", alt: "Tall storage tanks with green railings against a blue sky", border: "1.5px solid #061a1f22" },
-  { t: "Export buyers", d: "Petroleum products for regional markets, arranged end to end.", bg: "#0c3b45", fg: "#efe6d6", img: "port", alt: "A container port lit up at night" },
+  { t: "Export buyers", d: "Petroleum products for regional markets, arranged end to end.", bg: "#0c3b45", fg: "#efe6d6", img: "coast-port", alt: "Cargo ships at a tropical port seen across the bay" },
 ];
 
 export const pillars: { t: string; d: string; icon: string }[] = [
@@ -39,17 +39,17 @@ export const pillars: { t: string; d: string; icon: string }[] = [
 
 export const strip1: [string, string, boolean?][] = [
   ["trucks", "Tanker and mixer trucks at a depot"],
-  ["deck", "Pipelines on the deck of a tanker ship"],
-  ["tanks", "Storage tanks against a blue sky", true],
-  ["port", "A port at night"],
+  ["deck", "Pipelines on the deck of a tanker ship", true],
+  ["harbour", "A busy harbour with ships and barges"],
+  ["placards", "Hazard placards on a fuel tanker", true],
   ["diesel", "A tanker truck on the road"],
 ];
 export const strip2: [string, string, boolean?][] = [
-  ["ship", "A tanker ship at sea"],
+  ["bunker", "A tanker vessel at sea, seen from above"],
   ["station", "A fuel station canopy at night"],
-  ["fleet", "A row of tanker trucks"],
+  ["worker", "A worker in a hard hat and safety vest", true],
   ["tanks-sea", "Waterfront storage tanks"],
-  ["kerosene", "Stacked drums"],
+  ["generator", "A standby diesel generator"],
 ];
 
 export const marqueeWords = ["Diesel", "Wholesale", "Super petrol", "Bunkering", "Kerosene", "Export", "Lubricants", "East Africa"];
@@ -77,10 +77,10 @@ export const MOMBASA = project(-4.04, 39.67);
 export const services: { t: string; d: string; inc: string[]; img: string }[] = [
   { t: "Bulk wholesale supply", d: "Diesel, petrol, kerosene and lubricants in bulk for resellers, distributors and large users.", inc: ["Volume pricing", "Drum, tank or truckload", "Regular or one-off orders"], img: "tanks-sea" },
   { t: "Delivery & logistics", d: "Tanker delivery to your depot, station or site — scheduled around your operation.", inc: ["Placarded tankers", "Scheduled drops", "Collection from depot"], img: "diesel" },
-  { t: "Marine bunkering", d: "Marine fuel supplied to vessels calling at the port of Mombasa — at berth or at anchorage.", inc: ["Marine gas oil (MGO)", "At berth or anchorage", "Scheduled around port calls"], img: "deck" },
-  { t: "Export supply", d: "Supply for regional and international buyers, arranged end to end on international terms.", inc: ["FOB, CIF or DAP", "Export documentation support", "USD invoicing"], img: "ship" },
-  { t: "Contract & fleet supply", d: "Standing supply agreements that keep fleets and businesses fuelled without re-ordering every time.", inc: ["Agreed volumes & schedules", "Monthly statements", "Dedicated account contact"], img: "fleet" },
-  { t: "Site & generator fuelling", d: "Fuel for construction sites, farms, telecom masts and standby generators.", inc: ["On-site deliveries", "Remote & rural sites", "Urgent top-ups"], img: "construction" },
+  { t: "Marine bunkering", d: "Marine fuel supplied to vessels calling at the port of Mombasa — at berth or at anchorage.", inc: ["Marine gas oil (MGO)", "At berth or anchorage", "Scheduled around port calls"], img: "bunker" },
+  { t: "Export supply", d: "Supply for regional and international buyers, arranged end to end on international terms.", inc: ["FOB, CIF or DAP", "Export documentation support", "USD invoicing"], img: "harbour" },
+  { t: "Contract & fleet supply", d: "Standing supply agreements that keep fleets and businesses fuelled without re-ordering every time.", inc: ["Agreed volumes & schedules", "Monthly statements", "Dedicated account contact"], img: "trailer" },
+  { t: "Site & generator fuelling", d: "Fuel for construction sites, farms, telecom masts and standby generators.", inc: ["On-site deliveries", "Remote & rural sites", "Urgent top-ups"], img: "generator" },
   { t: "Lubricants supply", d: "Engine, gear and hydraulic oils matched to your fleet and machinery.", inc: ["Packs & drums", "Fleet and plant ranges", "Advice on the right grade"], img: "lubricants" },
 ];
 
