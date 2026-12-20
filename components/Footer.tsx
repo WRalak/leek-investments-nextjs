@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { company } from "@/lib/data";
 import { Icon } from "./Icon";
+import { LogoMark } from "./LogoMark";
 
 /** Footer with the company name sized to run exactly edge to edge. */
 export default function Footer() {
@@ -91,6 +92,7 @@ export default function Footer() {
           </div>
         </div>
         <p className="huge" id="foot" ref={word}>
+          <LogoMark className="fm" />
           {company.name}
         </p>
         <div className="fb">

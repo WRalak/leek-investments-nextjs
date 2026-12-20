@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { company, navLinks } from "@/lib/data";
+import { LogoMark } from "./LogoMark";
 
 type LenisLike = { stop: () => void; start: () => void };
 declare global {
@@ -81,8 +82,9 @@ export default function Nav() {
     <>
       <nav className={`${solid ? "solid" : ""} ${hidden && !open ? "hide" : ""}`}>
         <div className="wrap">
-          <a className="logo" href="#top" data-go>
-            {company.name}
+          <a className="logo" href="#top" data-go aria-label={`${company.name}, back to top`}>
+            <LogoMark />
+            <span>{company.name}</span>
           </a>
           <ul>
             {navLinks.map((l) => (

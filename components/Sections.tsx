@@ -2,6 +2,7 @@
 import { Split } from "./Split";
 import HeroShader from "./HeroShader";
 import { Icon } from "./Icon";
+import { LogoMark } from "./LogoMark";
 import { cities, company, marqueeWords, MOMBASA, pillars, preloadImages, products, project, sectors, seaLanes, strip1, strip2 } from "@/lib/data";
 
 const img = (f: string) => `/img/${f}.webp`;
@@ -10,7 +11,10 @@ export function Preloader() {
   return (
     <div id="pre" aria-hidden="true">
       <div className="top">
-        <span className="pre-logo">{company.name}</span>
+        <span className="pre-logo">
+          <LogoMark style={{ height: "1.2em", width: "auto" }} />
+          {company.name}
+        </span>
         <span>Petroleum wholesale &amp; export</span>
       </div>
       <div className="fr" id="pfr">
