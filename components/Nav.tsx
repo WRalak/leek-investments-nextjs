@@ -11,6 +11,7 @@ declare global {
 }
 
 const menuLinks = [
+  { href: "#services", label: "Services" },
   { href: "#products", label: "Products" },
   { href: "#reach", label: "Global reach" },
   { href: "#sectors", label: "Sectors" },

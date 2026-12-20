@@ -46,6 +46,7 @@ export default function Footer() {
             <h4>Explore</h4>
             <ul>
               {[
+                ["#services", "Services"],
                 ["#products", "Products"],
                 ["#reach", "Global reach"],
                 ["#sectors", "Sectors"],
