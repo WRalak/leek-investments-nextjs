@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import { Split } from "./Split";
 import HeroShader from "./HeroShader";
+import { Icon } from "./Icon";
 import { cities, company, marqueeWords, MOMBASA, pillars, preloadImages, products, project, sectors, seaLanes, strip1, strip2 } from "@/lib/data";
 
 const img = (f: string) => `/img/${f}.webp`;
@@ -127,12 +128,13 @@ export function About() {
       </div>
       <div className="wrap facts">
         {[
-          ["EPRA", "Licensed for wholesale and export of petroleum products"],
-          ["Bulk", "By the drum, the tank or the truckload"],
-          ["Export", "Supply for buyers across borders, on international terms"],
-          ["Direct", "Talk to the people who handle your order"],
-        ].map(([b, t]) => (
+          ["EPRA", "Licensed for wholesale and export of petroleum products", "shield"],
+          ["Bulk", "By the drum, the tank or the truckload", "tank"],
+          ["Export", "Supply for buyers across borders, on international terms", "globe"],
+          ["Direct", "Talk to the people who handle your order", "handshake"],
+        ].map(([b, t, ic]) => (
           <div className="rv" key={b}>
+            <Icon name={ic} className="fi" />
             <b>{b}</b>
             <span>{t}</span>
           </div>

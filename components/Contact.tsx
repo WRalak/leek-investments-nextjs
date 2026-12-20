@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Split } from "./Split";
+import { Icon } from "./Icon";
 import { company, products } from "@/lib/data";
 
 const fields = { qn: "", qp: "", qprod: products[0].n, qq: "", qd: "Delivered (local)", ql: "", qc: "USD", qco: "", qx: "" };
@@ -57,16 +58,25 @@ export default function Contact() {
           <ul className="phl">
             {company.phones.map((p) => (
               <li key={p.tel}>
-                <a href={`tel:${p.tel}`}>{p.display}</a>
+                <span className="r">
+                  <span className="ib"><Icon name="phone" /></span>
+                  <a href={`tel:${p.tel}`}>{p.display}</a>
+                </span>
                 <small>{p.label}</small>
               </li>
             ))}
             <li>
-              <a href={`mailto:${company.email}`}>{company.email}</a>
+              <span className="r">
+                <span className="ib"><Icon name="mail" /></span>
+                <a href={`mailto:${company.email}`}>{company.email}</a>
+              </span>
               <small>Email</small>
             </li>
             <li>
-              <span>Mombasa/Malindi Rd, Mombasa, Kenya</span>
+              <span className="r">
+                <span className="ib"><Icon name="pin" /></span>
+                <span>Mombasa/Malindi Rd, Mombasa, Kenya</span>
+              </span>
               <small>Head office</small>
             </li>
           </ul>

@@ -4,6 +4,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Split } from "./Split";
+import { Icon } from "./Icon";
 import { services } from "@/lib/data";
 
 /** Expandable services list; on desktop a photo follows the cursor while hovering a row. */
@@ -54,11 +55,16 @@ export default function Services() {
           </div>
           <p className="rv">More than a fuel supplier — a supply partner on land and at sea, handling volume, delivery, bunkering, export and the paperwork in between.</p>
         </div>
-        <ul className="svc" onPointerLeave={() => setHover(null)}>
+        <ul className="svc" id="svc" onPointerLeave={() => setHover(null)}>
           {services.map((v, i) => (
             <li key={v.t} className={`rv ${open === i ? "open" : ""}`} onPointerEnter={() => setHover(i)}>
               <button id={`svb${i}`} aria-expanded={open === i} aria-controls={`svm${i}`} onClick={() => toggle(i)}>
-                <h3>{v.t}</h3>
+                <div className="st">
+                  <span className="si">
+                    <Icon name={v.ic} />
+                  </span>
+                  <h3>{v.t}</h3>
+                </div>
                 <p className="sd">{v.d}</p>
                 <span className="pl" aria-hidden="true" />
               </button>

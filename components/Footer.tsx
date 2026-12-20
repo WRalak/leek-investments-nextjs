@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { company } from "@/lib/data";
+import { Icon } from "./Icon";
 
 /** Footer with the company name sized to run exactly edge to edge. */
 export default function Footer() {
@@ -64,22 +65,25 @@ export default function Footer() {
           </div>
           <div>
             <h4>Talk to us</h4>
-            <ul>
+            <ul className="tl">
               {company.phones.map((p) => (
                 <li key={p.tel}>
+                  <Icon name="phone" />
                   <a href={`tel:${p.tel}`}>{p.display}</a>
                 </li>
               ))}
               <li>
+                <Icon name="mail" />
                 <a href={`mailto:${company.email}`}>{company.email}</a>
               </li>
             </ul>
           </div>
           <div>
             <h4>Head office</h4>
-            <ul>
-              {[...company.address, company.licence, "GMT+3 (EAT)"].map((l) => (
+            <ul className="tl">
+              {[...company.address, company.licence, "GMT+3 (EAT)"].map((l, i) => (
                 <li key={l}>
+                  <Icon name={["pin", "globe", "shield", "clock"][i]} />
                   <span>{l}</span>
                 </li>
               ))}

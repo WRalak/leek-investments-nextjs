@@ -9,6 +9,7 @@ h1,h2,h3{font-family:var(--f);font-weight:900;line-height:.95;letter-spacing:-.0
 .sf{font-family:var(--f);font-style:italic;font-weight:500;letter-spacing:-.03em}
 a{color:inherit}[hidden]{display:none!important}
 img{display:block;max-width:100%}
+.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
 .wrap{max-width:1360px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
 .lab{font-size:14px;color:var(--mute);display:flex;align-items:center;gap:10px}.lab::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--flare)}
 .btn{font:600 16px/1 var(--f);min-height:52px;padding:0 26px;border-radius:999px;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:10px;text-decoration:none;background:var(--flare);color:#1a0a03}
@@ -290,3 +291,12 @@ footer{background:var(--ink);color:var(--sand);padding:clamp(80px,10vw,140px) 0 
 #sfloat img.on{opacity:1;transform:scale(1)}
 @media(hover:none),(max-width:860px){#sfloat{display:none}.svc .inn .ph-img{display:block}}
 @media(max-width:760px){.svc button{grid-template-columns:minmax(0,1fr) 48px;gap:16px}.svc .sd{grid-column:1/-1;grid-row:2}.svc .pl{width:48px;height:48px;grid-column:2;grid-row:1}.svc .inn{grid-template-columns:1fr;gap:16px}.svc .inn .ph-img,.svc .inn ul,.svc .inn a{grid-column:auto}}
+
+.svc .st{display:flex;align-items:center;gap:clamp(14px,2vw,24px)}
+.svc .si{width:clamp(46px,4.6vw,62px);height:clamp(46px,4.6vw,62px);border-radius:16px;border:1px solid #efe6d633;display:grid;place-items:center;color:var(--flare);font-size:clamp(22px,2.2vw,28px);flex:none;transition:background .3s,color .3s,border-color .3s,transform .5s cubic-bezier(.2,.8,.1,1)}
+.svc li:hover .si,.svc li.open .si{background:var(--flare);color:#1a0a03;border-color:var(--flare);transform:rotate(-6deg)}
+.facts .fi{font-size:32px;color:var(--flare);margin-bottom:16px}
+.phl .r{display:flex;align-items:center;gap:14px;min-width:0}
+.phl .ib{width:42px;height:42px;border-radius:50%;border:1px solid #efe6d633;display:grid;place-items:center;color:var(--flare);font-size:19px;flex:none}
+.phl .r a,.phl .r span{overflow-wrap:anywhere}
+.ft .tl li{display:flex;align-items:center;gap:10px}.ft .tl .ic{color:var(--flare);font-size:16px}

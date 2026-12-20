@@ -74,14 +74,14 @@ export const seaLanes: City[] = [
 export const project = (la: number, lo: number): [number, number] => [20 + ((lo - 26) / (76 - 26)) * 560, 20 + ((28 - la) / (28 + 10)) * 480];
 export const MOMBASA = project(-4.04, 39.67);
 
-export const services: { t: string; d: string; inc: string[]; img: string }[] = [
-  { t: "Bulk wholesale supply", d: "Diesel, petrol, kerosene and lubricants in bulk for resellers, distributors and large users.", inc: ["Volume pricing", "Drum, tank or truckload", "Regular or one-off orders"], img: "tanks-sea" },
-  { t: "Delivery & logistics", d: "Tanker delivery to your depot, station or site — scheduled around your operation.", inc: ["Placarded tankers", "Scheduled drops", "Collection from depot"], img: "night-tanker" },
-  { t: "Marine bunkering", d: "Marine fuel supplied to vessels calling at the port of Mombasa — at berth or at anchorage.", inc: ["Marine gas oil (MGO)", "At berth or anchorage", "Scheduled around port calls"], img: "bunker" },
-  { t: "Export supply", d: "Supply for regional and international buyers, arranged end to end on international terms.", inc: ["FOB, CIF or DAP", "Export documentation support", "USD invoicing"], img: "harbour" },
-  { t: "Contract & fleet supply", d: "Standing supply agreements that keep fleets and businesses fuelled without re-ordering every time.", inc: ["Agreed volumes & schedules", "Monthly statements", "Dedicated account contact"], img: "trailer" },
-  { t: "Site & generator fuelling", d: "Fuel for construction sites, farms, telecom masts and standby generators.", inc: ["On-site deliveries", "Remote & rural sites", "Urgent top-ups"], img: "generator" },
-  { t: "Lubricants supply", d: "Engine, gear and hydraulic oils matched to your fleet and machinery.", inc: ["Packs & drums", "Fleet and plant ranges", "Advice on the right grade"], img: "lubricants" },
+export const services: { t: string; ic: string; d: string; inc: string[]; img: string }[] = [
+  { t: "Bulk wholesale supply", ic: "drum", d: "Diesel, petrol, kerosene and lubricants in bulk for resellers, distributors and large users.", inc: ["Volume pricing", "Drum, tank or truckload", "Regular or one-off orders"], img: "tanks-sea" },
+  { t: "Delivery & logistics", ic: "truck", d: "Tanker delivery to your depot, station or site — scheduled around your operation.", inc: ["Placarded tankers", "Scheduled drops", "Collection from depot"], img: "night-tanker" },
+  { t: "Marine bunkering", ic: "ship", d: "Marine fuel supplied to vessels calling at the port of Mombasa — at berth or at anchorage.", inc: ["Marine gas oil (MGO)", "At berth or anchorage", "Scheduled around port calls"], img: "bunker" },
+  { t: "Export supply", ic: "globe", d: "Supply for regional and international buyers, arranged end to end on international terms.", inc: ["FOB, CIF or DAP", "Export documentation support", "USD invoicing"], img: "harbour" },
+  { t: "Contract & fleet supply", ic: "contract", d: "Standing supply agreements that keep fleets and businesses fuelled without re-ordering every time.", inc: ["Agreed volumes & schedules", "Monthly statements", "Dedicated account contact"], img: "trailer" },
+  { t: "Site & generator fuelling", ic: "power", d: "Fuel for construction sites, farms, telecom masts and standby generators.", inc: ["On-site deliveries", "Remote & rural sites", "Urgent top-ups"], img: "generator" },
+  { t: "Lubricants supply", ic: "oil", d: "Engine, gear and hydraulic oils matched to your fleet and machinery.", inc: ["Packs & drums", "Fleet and plant ranges", "Advice on the right grade"], img: "lubricants" },
 ];
 
 export const navLinks = [
