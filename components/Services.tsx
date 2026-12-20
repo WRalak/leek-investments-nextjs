@@ -52,7 +52,7 @@ export default function Services() {
               <Split text="do for you." className="sf" />
             </h2>
           </div>
-          <p className="rv">More than a fuel supplier — a supply partner that handles volume, delivery, export and the paperwork in between.</p>
+          <p className="rv">More than a fuel supplier — a supply partner on land and at sea, handling volume, delivery, bunkering, export and the paperwork in between.</p>
         </div>
         <ul className="svc" onPointerLeave={() => setHover(null)}>
           {services.map((v, i) => (

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: "Leek Investments Ltd — Petroleum Wholesale & Export",
   description:
     "EPRA-licensed wholesaler and exporter of petroleum products — diesel, petrol, kerosene and lubricants — supplying businesses in Kenya and buyers across East Africa from the port of Mombasa.",
-  keywords: ["petroleum wholesale Kenya", "fuel export Mombasa", "diesel supplier Kenya", "bulk fuel East Africa", "Leek Investments"],
+  keywords: ["petroleum wholesale Kenya", "fuel export Mombasa", "diesel supplier Kenya", "bulk fuel East Africa", "marine bunkering Mombasa", "Leek Investments"],
   openGraph: {
     title: "Leek Investments Ltd — Petroleum Wholesale & Export",
     description: "Bulk fuels and lubricants for businesses at home and buyers across borders, from Africa's eastern gateway port.",

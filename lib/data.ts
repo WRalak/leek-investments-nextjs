@@ -52,7 +52,7 @@ export const strip2: [string, string, boolean?][] = [
   ["kerosene", "Stacked drums"],
 ];
 
-export const marqueeWords = ["Diesel", "Wholesale", "Super petrol", "Export", "Kerosene", "East Africa", "Lubricants", "Global trade"];
+export const marqueeWords = ["Diesel", "Wholesale", "Super petrol", "Bunkering", "Kerosene", "Export", "Lubricants", "East Africa"];
 export const preloadImages = ["hero", "tanks-sea", "diesel", "ship", "farm", "construction", "nozzles", "port"];
 
 /* map: [name, lat, lon, label dx, label dy, text-anchor] */
@@ -77,6 +77,7 @@ export const MOMBASA = project(-4.04, 39.67);
 export const services: { t: string; d: string; inc: string[]; img: string }[] = [
   { t: "Bulk wholesale supply", d: "Diesel, petrol, kerosene and lubricants in bulk for resellers, distributors and large users.", inc: ["Volume pricing", "Drum, tank or truckload", "Regular or one-off orders"], img: "tanks-sea" },
   { t: "Delivery & logistics", d: "Tanker delivery to your depot, station or site — scheduled around your operation.", inc: ["Placarded tankers", "Scheduled drops", "Collection from depot"], img: "diesel" },
+  { t: "Marine bunkering", d: "Marine fuel supplied to vessels calling at the port of Mombasa — at berth or at anchorage.", inc: ["Marine gas oil (MGO)", "At berth or anchorage", "Scheduled around port calls"], img: "deck" },
   { t: "Export supply", d: "Supply for regional and international buyers, arranged end to end on international terms.", inc: ["FOB, CIF or DAP", "Export documentation support", "USD invoicing"], img: "ship" },
   { t: "Contract & fleet supply", d: "Standing supply agreements that keep fleets and businesses fuelled without re-ordering every time.", inc: ["Agreed volumes & schedules", "Monthly statements", "Dedicated account contact"], img: "fleet" },
   { t: "Site & generator fuelling", d: "Fuel for construction sites, farms, telecom masts and standby generators.", inc: ["On-site deliveries", "Remote & rural sites", "Urgent top-ups"], img: "construction" },

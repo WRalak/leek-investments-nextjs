@@ -223,6 +223,7 @@ export function Reach() {
             <span><b>FOB</b>Free on board</span>
             <span><b>CIF</b>Cost, insurance &amp; freight</span>
             <span><b>DAP</b>Delivered at place</span>
+            <span><b>MGO</b>Marine bunkering</span>
             <span><b>USD</b>&amp; KES invoicing</span>
           </div>
           <a className="btn mag" href="#contact" data-go data-c="Export">
